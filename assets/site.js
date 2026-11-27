@@ -1,4 +1,4 @@
-// Blue Sky Milano — site.js
+// BlueSky Apartment Milano — site.js
 // Mobile nav toggle + cookie consent banner + mappa con consenso + statistiche Umami (anonime, senza cookie)
 // Lo stesso file serve le pagine italiane e quelle inglesi (/en/): la lingua si legge da <html lang>.
 
